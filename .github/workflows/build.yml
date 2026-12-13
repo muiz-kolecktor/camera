@@ -25,7 +25,7 @@ jobs:
 
       - name: Generate Gradle wrapper
         working-directory: extracted/CameraApp
-        run: gradle wrapper --gradle-version 8.10.2
+        run: gradle wrapper --gradle-version 8.11.1
 
       - name: Build debug APK
         working-directory: extracted/CameraApp
